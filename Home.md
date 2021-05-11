@@ -11,7 +11,7 @@ The starting point of the `dada2` pipeline is a set of demultiplexed fastq files
 * [Step 5: Infer sample composition](https://github.com/benalric/Metab_pipeline_v2/tree/main/scripts/dada2_denoising_merging.md)
 * [Step 6: Merge paired reads](https://github.com/benalric/Metab_pipeline_v2/tree/main/scripts/dada2_denoising_merging.md)
 * [Step 7: Make sequence table](https://github.com/benalric/Metab_pipeline_v2/tree/main/scripts/dada2_denoising_merging.md)
-* [Step 8: Remove chimeras](https://github.com/benalric/Metab_pipeline_v2/tree/main/sripts/dada2_chimeras.md)
+* [Step 8: Remove chimeras](https://github.com/benalric/MetaB_pipeline_v2/blob/main/scripts/dada2_chimeras.md)
   
 The output of pipeline is a table of ASVs with rows corresponding to samples and columns to amplicon. In this matrix, the value of each entry is the number of times ASV was observed in that sample. This table is analogous to the traditional OTU table, except at higher resolution, i.e. exact amplicon sequence variants rather than (usually 97%) clusters of sequencing reads.
 
